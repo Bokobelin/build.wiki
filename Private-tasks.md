@@ -1,4 +1,3 @@
-# Private tasks
 Private tasks are tasks that can be called as a dependency from another task, but not as entry point for the file. Here's an example:
 ```
 say = echo
